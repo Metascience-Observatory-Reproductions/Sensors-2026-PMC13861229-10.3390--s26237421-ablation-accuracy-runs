@@ -1,0 +1,61 @@
+variant,element,y_pt,accuracy_pct
+w/o Semantic Context,box_top (Q3),232.3727,84.05974
+w/o Semantic Context,box_bottom (Q1),254.8620,81.42570
+w/o Semantic Context,median,236.3709,83.59145
+w/o Semantic Context,mean,239.8839,83.18000
+w/o Semantic Context,upper_cap,199.0948,87.95737
+w/o Semantic Context,lower_cap,279.0441,78.59340
+w/o Reliability-Aware Fusion,box_top (Q3),234.3793,83.82472
+w/o Reliability-Aware Fusion,box_bottom (Q1),253.3628,81.60130
+w/o Reliability-Aware Fusion,median,245.2217,82.55481
+w/o Reliability-Aware Fusion,mean,243.8967,82.71000
+w/o Reliability-Aware Fusion,upper_cap,225.1380,84.90709
+w/o Reliability-Aware Fusion,lower_cap,276.7536,78.86167
+w/o Cross-Modal Attention,box_top (Q3),221.2140,85.36668
+w/o Cross-Modal Attention,box_bottom (Q1),254.5073,81.46724
+w/o Cross-Modal Attention,median,236.4298,83.58456
+w/o Cross-Modal Attention,mean,235.9564,83.64000
+w/o Cross-Modal Attention,upper_cap,199.1556,87.95026
+w/o Cross-Modal Attention,lower_cap,267.2814,79.97110
+w/o Cross-Scale Alignment,box_top (Q3),230.9391,84.22765
+w/o Cross-Scale Alignment,box_bottom (Q1),262.4768,80.53383
+w/o Cross-Scale Alignment,median,248.4855,82.17254
+w/o Cross-Scale Alignment,mean,246.8850,82.36000
+w/o Cross-Scale Alignment,upper_cap,214.6266,86.13823
+w/o Cross-Scale Alignment,lower_cap,287.7902,77.56902
+w/o Temporal State Modeling,box_top (Q3),234.9509,83.75777
+w/o Temporal State Modeling,box_bottom (Q1),270.4584,79.59900
+w/o Temporal State Modeling,median,249.7930,82.01941
+w/o Temporal State Modeling,mean,254.0569,81.52000
+w/o Temporal State Modeling,upper_cap,211.5617,86.49720
+w/o Temporal State Modeling,lower_cap,291.7959,77.09986
+w/o Scene-Aware Gating,box_top (Q3),224.0867,85.03023
+w/o Scene-Aware Gating,box_bottom (Q1),245.7837,82.48899
+w/o Scene-Aware Gating,median,233.0607,83.97916
+w/o Scene-Aware Gating,mean,232.7120,84.02000
+w/o Scene-Aware Gating,upper_cap,192.1471,88.77111
+w/o Scene-Aware Gating,lower_cap,269.9409,79.65961
+w/o Shared Trans. Decoder,box_top (Q3),225.1268,84.90840
+w/o Shared Trans. Decoder,box_bottom (Q1),251.2954,81.84344
+w/o Shared Trans. Decoder,median,235.1411,83.73549
+w/o Shared Trans. Decoder,mean,237.4079,83.47000
+w/o Shared Trans. Decoder,upper_cap,203.9192,87.39232
+w/o Shared Trans. Decoder,lower_cap,282.1063,78.23475
+w/o Task Routing,box_top (Q3),217.3465,85.81967
+w/o Task Routing,box_bottom (Q1),243.6405,82.74001
+w/o Task Routing,median,229.3173,84.41759
+w/o Task Routing,mean,229.6383,84.38000
+w/o Task Routing,upper_cap,183.3133,89.80576
+w/o Task Routing,lower_cap,261.8519,80.60702
+Simple Concatenation,box_top (Q3),243.0551,82.80858
+Simple Concatenation,box_bottom (Q1),274.2020,79.16053
+Simple Concatenation,median,255.5522,81.34486
+Simple Concatenation,mean,260.5458,80.76000
+Simple Concatenation,upper_cap,220.4193,85.45977
+Simple Concatenation,lower_cap,314.6174,74.42692
+Full Model,box_top (Q3),188.4893,89.19953
+Full Model,box_bottom (Q1),218.6049,85.67228
+Full Model,median,211.2467,86.53409
+Full Model,mean,204.1952,87.36000
+Full Model,upper_cap,169.4943,91.42430
+Full Model,lower_cap,226.2178,84.78062
