@@ -3,7 +3,7 @@
 **Summary**
 
 - All 250 dots of Figure 6 (PDF page 28; "Accuracy (%)", ten ablation variants, 25 dots each) are reproduced on both axes by NumPy's legacy seeded generator: 250 of 250 heights and 250 of 250 sideways positions, 500 coordinates in all.
-- Recipe: `np.random.seed(101)`; for each variant, 25 standard-normal draws, rescaled so that their mean is the variant's accuracy mean in Table 5 and their (population) SD is the Table 5 95% CI × 5 / 1.96. The sideways jitter is the next 250 draws of the same stream, `np.random.uniform(-0.14, 0.14)`. No constant is fitted: the largest difference is 1.0e-05 accuracy points.
+- Recipe: `np.random.seed(101)`; for each variant, 25 standard-normal draws, rescaled so that their mean is the variant's accuracy mean in Table 5 and their (population) SD is the Table 5 95% CI × 5 / 1.96. The sideways jitter is the next 250 draws of the same stream, `np.random.uniform(-0.14, 0.14)`. No constant is fitted: the largest difference is 1.04e-05 accuracy points.
 - The paper presents the dots as accuracies from "25 repeated Monte Carlo runs" with "independent random seeds and stochastic sensor dropout masks" (Section 4.4). It does not say that the plotted values were generated, and its Methods state that no synthetic data were used.
 - Each variant's 25 dots have exactly the Table 5 mean; the boxes, medians, means and whiskers drawn in Figure 6 are the statistics of the same 250 dots (`checks.py`, items 1 and 3).
 
